@@ -1,0 +1,3 @@
+Mihaila;Brasov;3
+Ifrim;Madrid;2
+Popescu;Roma;3
